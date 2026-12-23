@@ -1,6 +1,6 @@
-const prisma = require("./portfolio-backend/src/config/prisma");
-const app = require("./portfolio-backend/src/app");
-const { PORT } = require("./portfolio-backend/src/config/env");
+const prisma = require("./src/config/prisma");
+const app = require("./src/app");
+const { PORT } = require("./src/config/env");
 
 async function start() {
   try {
