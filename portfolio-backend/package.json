@@ -5,7 +5,8 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "postinstall": "prisma7 generate"
   },
   "repository": {
     "type": "git",
@@ -30,10 +31,10 @@
     "passport": "^0.7.0",
     "passport-jwt": "^4.0.1",
     "passport-local": "^1.0.0",
-    "pg": "^8.23.1"
+    "pg": "^8.23.1",
+    "@prisma/prisma7": "^7.10.1"
   },
   "devDependencies": {
-    "@prisma/prisma7": "^7.10.1",
     "nodemon": "^3.1.14"
   }
 }
